@@ -1,0 +1,5 @@
+[book]
+authors = ["Finn Wulff"]
+language = "en"
+src = "mdbook_src"
+title = "auto manual dev"
